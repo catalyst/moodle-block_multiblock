@@ -49,12 +49,12 @@ class editblock_base extends block_multiblock_proxy_edit_form {
      * The block instance we are editing.
      * @var block_base
      */
-    private $_block;
+    private $editingblock;
     /**
      * The page we are editing this block in association with.
      * @var moodle_page
      */
-    private $_page;
+    private $editingpage;
 
     /**
      * Page where we are adding or editing the block
@@ -64,10 +64,10 @@ class editblock_base extends block_multiblock_proxy_edit_form {
      * @return moodle_page
      */
     protected function get_page(): moodle_page {
-        if (!$this->_page && !empty($this->_customdata['page'])) {
-            $this->_page = $this->_customdata['page'];
+        if (!$this->editingpage && !empty($this->_customdata['page'])) {
+            $this->editingpage = $this->_customdata['page'];
         }
-        return $this->_page;
+        return $this->editingpage;
     }
 
     /**
@@ -82,10 +82,10 @@ class editblock_base extends block_multiblock_proxy_edit_form {
      */
     protected function get_block(): block_base {
         $this->multiblock = $this->_customdata['multiblock'];
-        if (!$this->_block && !empty($this->_customdata['block'])) {
-            $this->_block = $this->_customdata['block'];
+        if (!$this->editingblock && !empty($this->_customdata['block'])) {
+            $this->editingblock = $this->_customdata['block'];
         }
-        return $this->_block;
+        return $this->editingblock;
     }
 
     /**
