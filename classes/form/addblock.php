@@ -23,6 +23,7 @@
  */
 
 namespace block_multiblock\form;
+
 use block_multiblock\helper;
 use core_plugin_manager;
 use moodleform;

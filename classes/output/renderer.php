@@ -21,6 +21,7 @@
  * @copyright 2019 Peter Spicer <peter.spicer@catalyst-eu.net>
  * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
+
 namespace block_multiblock\output;
 
 use plugin_renderer_base;
