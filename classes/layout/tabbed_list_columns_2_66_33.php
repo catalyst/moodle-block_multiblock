@@ -60,6 +60,6 @@ class tabbed_list_columns_2_66_33 extends abstract_layout {
      * @return string The Mustache template.
      */
     public function get_template(): string {
-        return 'block_multiblock/tabbed-list-columns-2-66-33-bootstrap4';
+        return 'block_multiblock/tabbed-list-columns-2-66-33-bootstrap5';
     }
 }

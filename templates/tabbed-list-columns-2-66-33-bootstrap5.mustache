@@ -15,7 +15,7 @@
     along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 }}
 {{!
-    @template block_multiblock/tabbed-list-columns-2-66-33
+    @template block_multiblock/tabbed-list-columns-2-66-33-bootstrap5
 
     This template shows the multiple blocks in a tabbed view with 2 columns.
 
@@ -28,14 +28,16 @@
                 "title": "Block 1",
                 "content": "<p>Block 1</p>",
                 "footer": "My footer",
-                "active": true
+                "active": true,
+                "is_odd": true
             },
             {
                 "id": 2,
                 "title": "Block 2",
                 "content": "<p>Block 2</p>",
                 "footer": "",
-                "active": false
+                "active": false,
+                "is_odd": false
             }
         ]
     }
@@ -45,7 +47,7 @@
         {{#multiblock}}
             {{#is_odd}}
                 <li class="nav-item" role="presentation">
-                    <a class="nav-link{{#active}} active{{/active}}" id="multiblock-tab-{{multiblockid}}-{{id}}" data-toggle="tab" href="#multiblock-{{multiblockid}}-{{id}}" role="tab" aria-controls="multiblock-{{multiblockid}}-{{id}}" aria-selected="{{#active}}true{{/active}}{{^active}}false{{/active}}">{{{title}}}</a>
+                    <a class="nav-link{{#active}} active{{/active}}" id="multiblock-tab-{{multiblockid}}-{{id}}" data-bs-toggle="tab" href="#multiblock-{{multiblockid}}-{{id}}" role="tab" aria-controls="multiblock-{{multiblockid}}-{{id}}" aria-selected="{{#active}}true{{/active}}{{^active}}false{{/active}}">{{{title}}}</a>
                 </li>
             {{/is_odd}}
         {{/multiblock}}
