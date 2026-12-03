@@ -15,7 +15,7 @@
     along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 }}
 {{!
-    @template block_multiblock/dropdown-bootstrap4
+    @template block_multiblock/dropdown-bootstrap5
 
     This template shows the multiple blocks in a tabbed view
 
@@ -43,10 +43,10 @@
 <div class="multiblock multiblock-dropdown">
     <ul class="nav nav-pills" id="multiblock-container-{{multiblockid}}" role="tablist">
         <li class="nav-item dropdown" role="presentation">
-            <a class="nav-link dropdown-toggle active" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">{{#multiblock}}{{#active}}{{title}}{{/active}}{{/multiblock}}</a>
+            <a class="nav-link dropdown-toggle active" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">{{#multiblock}}{{#active}}{{title}}{{/active}}{{/multiblock}}</a>
             <div class="dropdown-menu">
             {{#multiblock}}
-                <a class="dropdown-item" id="multiblock-tab-{{multiblockid}}-{{id}}" data-toggle="tab" href="#multiblock-{{multiblockid}}-{{id}}" role="tab" aria-controls="multiblock-{{multiblockid}}-{{id}}">{{{title}}}</a>
+                <a class="dropdown-item{{#active}} active{{/active}}" id="multiblock-tab-{{multiblockid}}-{{id}}" data-bs-toggle="tab" href="#multiblock-{{multiblockid}}-{{id}}" role="tab" aria-controls="multiblock-{{multiblockid}}-{{id}}" aria-selected="{{#active}}true{{/active}}{{^active}}false{{/active}}">{{{title}}}</a>
             {{/multiblock}}
             </div>
         </li>

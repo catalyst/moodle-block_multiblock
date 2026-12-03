@@ -33,8 +33,14 @@ Feature: Dropdown presentation
     And I should see "Lorem ipsum dolor sit" in the ".block_multiblock" "css_element"
     And I should not see "Ut enim ad minim veniam" in the ".block_multiblock" "css_element"
     # First, open the dropdown.
-    And I click on "First Item" "link"
+    And I click on ".multiblock-dropdown .dropdown-toggle" "css_element"
     # Second, pick the new thing.
-    And I click on "Second Item" "link"
+    And I click on "Second Item" "link" in the ".multiblock-dropdown .dropdown-menu" "css_element"
+    And I should see "Second Item" in the ".multiblock-dropdown .dropdown-toggle" "css_element"
     And I should not see "Lorem ipsum dolor sit" in the ".block_multiblock" "css_element"
     And I should see "Ut enim ad minim veniam" in the ".block_multiblock" "css_element"
+    And I click on ".multiblock-dropdown .dropdown-toggle" "css_element"
+    And I click on "First Item" "link" in the ".multiblock-dropdown .dropdown-menu" "css_element"
+    And I should see "First Item" in the ".multiblock-dropdown .dropdown-toggle" "css_element"
+    And I should see "Lorem ipsum dolor sit" in the ".block_multiblock" "css_element"
+    And I should not see "Ut enim ad minim veniam" in the ".block_multiblock" "css_element"

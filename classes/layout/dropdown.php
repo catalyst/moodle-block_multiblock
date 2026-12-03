@@ -24,8 +24,6 @@
 
 namespace block_multiblock\layout;
 
-use block_multiblock\helper;
-
 /**
  * Behaviour for dropdown layout.
  *
@@ -49,6 +47,6 @@ class dropdown extends abstract_layout {
      * @return string The Mustache template.
      */
     public function get_template(): string {
-        return 'block_multiblock/dropdown-bootstrap3';
+        return 'block_multiblock/dropdown-bootstrap5';
     }
 }
