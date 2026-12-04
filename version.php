@@ -25,9 +25,9 @@
 defined('MOODLE_INTERNAL') || die();
 
 
-$plugin->version   = 2025030701;
-$plugin->release   = 2025030701;
-$plugin->requires  = 2022041902; // Moodle 4.2.
+$plugin->version   = 2025030702;
+$plugin->release   = 2025030702;
+$plugin->requires  = 2023042400; // Moodle 4.2.
 $plugin->component = 'block_multiblock';
 $plugin->maturity  = MATURITY_STABLE;
 $plugin->supported = [402, 405];     // A range of branch numbers of supported moodle versions.
