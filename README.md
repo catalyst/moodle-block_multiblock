@@ -21,6 +21,10 @@ layouts are bundled with Multiblock.
 | Totara 20+        | `TOTARA_20_STABLE` |
 | Totara 17-19      | `MOODLE_402_STABLE`|
 
+On `MOODLE_500_STABLE`, the web Carousel and two-column tab layouts use
+`carousel-bootstrap5.mustache` and `tabbed-list-columns-2-66-33-bootstrap5.mustache`.
+If your theme overrides their `-bootstrap4` templates, update the overrides
+to use the new names and Bootstrap 5 markup.
 
 ## What styles of presentation are there?
 

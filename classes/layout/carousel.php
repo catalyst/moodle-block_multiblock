@@ -49,6 +49,6 @@ class carousel extends abstract_layout {
      * @return string The Mustache template.
      */
     public function get_template(): string {
-        return 'block_multiblock/carousel-bootstrap4';
+        return 'block_multiblock/carousel-bootstrap5';
     }
 }

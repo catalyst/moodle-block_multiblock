@@ -23,6 +23,7 @@
  */
 
 namespace block_multiblock\form;
+
 use block_multiblock\helper;
 use core_plugin_manager;
 use moodleform;
@@ -142,7 +143,7 @@ class addblock extends moodleform {
 
             // Does it have a title?
             if (!empty($sibling->configdata)) {
-                $config = unserialize(base64_decode($sibling->configdata));
+                $config = unserialize_object(base64_decode($sibling->configdata));
                 if (!empty($config->title)) {
                     $blocks[$instanceid] = $config->title . ' (' . get_string('pluginname', 'block_' . $sibling->blockname) . ')';
                     continue;

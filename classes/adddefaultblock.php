@@ -24,6 +24,7 @@
  */
 
 namespace block_multiblock;
+
 use block_multiblock\helper;
 
 /**

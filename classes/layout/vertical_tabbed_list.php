@@ -60,6 +60,6 @@ class vertical_tabbed_list extends abstract_layout {
      * @return string The Mustache template.
      */
     public function get_template(): string {
-        return 'block_multiblock/vertical-tabbed-list-bootstrap4';
+        return 'block_multiblock/vertical-tabbed-list-bootstrap5';
     }
 }

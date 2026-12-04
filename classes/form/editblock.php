@@ -23,6 +23,7 @@
  */
 
 namespace block_multiblock\form;
+
 use block_multiblock;
 use block_multiblock\form\editblock_constructor;
 

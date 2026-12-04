@@ -41,6 +41,6 @@ Feature: Tabbed layout
     And I should see "Second Item" in the ".block_multiblock" "css_element"
     And I should see "Lorem ipsum dolor sit" in the ".block_multiblock" "css_element"
     And I should not see "Ut enim ad minim veniam" in the ".block_multiblock" "css_element"
-    And I click on "Second Item" "link"
+    And I click on "Second Item" "button" in the ".block_multiblock" "css_element"
     And I should not see "Lorem ipsum dolor sit" in the ".block_multiblock" "css_element"
     And I should see "Ut enim ad minim veniam" in the ".block_multiblock" "css_element"

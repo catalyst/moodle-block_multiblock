@@ -51,9 +51,9 @@ class helper {
     /**
      * Sets the block parent URL (i.e. fake context) for permissions checks.
      *
-     * @param moodle_url $url The URL to set this to (will be reused if not supplied)
+     * @param moodle_url|null $url The URL to set this to (will be reused if not supplied)
      */
-    public static function set_page_fake_url(moodle_url $url = null) {
+    public static function set_page_fake_url(?moodle_url $url = null) {
         global $PAGE;
 
         if (!is_null($url)) {
@@ -69,7 +69,7 @@ class helper {
     /**
      * Sets the real page URL (e.g. management).
      *
-     * @param moodle_url $url The URL to set this to (will be reused if not supplied)
+     * @param moodle_url|null $url The URL to set this to (will be reused if not supplied)
      */
     public static function set_page_real_url(?moodle_url $url = null) {
         global $PAGE;
